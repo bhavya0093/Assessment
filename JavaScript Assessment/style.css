@@ -1,0 +1,111 @@
+
+:root {
+    --bg: #f2f2f2;
+    --card: #ffffff;
+    --text: #222222;
+    --button: #4a6cf7;
+    --button-text: #ffffff;
+}
+
+body.dark {
+    --bg: #1b1b1b;
+    --card: #2a2a2a;
+    --text: #f1f1f1;
+    --button: #7b93ff;
+    --button-text: #111111;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 15px;
+    text-align: center;
+}
+
+.card {
+    background: var(--card);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.add-btn {
+    width: 100%;
+    padding: 10px;
+    background: var(--button);
+    color: var(--button-text);
+}
+
+.theme-btn {
+    padding: 8px 12px;
+    background: var(--button);
+    color: var(--button-text);
+    float: right;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+    min-height: 18px;
+    margin: 0 0 10px 0;
+}
+
+.link-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.link-btn {
+    flex: 1;
+    display: block;
+    padding: 12px;
+    background: var(--button);
+    color: var(--button-text);
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.remove-btn {
+    padding: 0 12px;
+    background: #e74c3c;
+    color: white;
+}
+
+.empty {
+    color: gray;
+}
+
+@media (min-width: 700px) {
+    .container {
+        margin-top: 30px;
+    }
+}

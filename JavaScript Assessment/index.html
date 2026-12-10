@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bio-Stack Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <button id="themeBtn" class="theme-btn">Dark Mode</button>
+
+        <h1>Bio-Stack Builder</h1>
+
+        <div class="card">
+            <h2>Add New Link</h2>
+            <form id="linkForm">
+                <input type="text" id="title" placeholder="Title (e.g. Instagram)">
+                <input type="text" id="url" placeholder="URL (https://...)">
+                <p id="error" class="error"></p>
+                <button type="submit" class="add-btn">Add Link</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Profile Preview</h2>
+            <div id="preview"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
